@@ -1,0 +1,132 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f4fb;
+    color: #292943;
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    color: #6554d9;
+    font-size: 36px;
+    text-align: center;
+}
+
+/* Section headings */
+h2 {
+    color: #39345c;
+    text-align: center;
+}
+
+/* Center the expense form */
+form {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    max-width: 600px;
+    width: 100%;
+    margin: 25px auto;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+/* Input fields */
+input, select {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #d9d8e8;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* Button */
+button {
+    background: #6855dc;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4936bd;
+}
+
+/* Total amount */
+h3 {
+    color: #6554d9;
+    font-size: 28px;
+}
+
+/* Center table */
+table {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+/* Table headings */
+th {
+    background: #e9e5ff;
+    color: #5141a5;
+    padding: 15px;
+    text-align: center;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eeeef5;
+    text-align: center;
+}
+
+/* Center summary lists */
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+li {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 9px;
+    border-left: 4px solid #8067e8;
+}
+
+/* Horizontal lines */
+hr {
+    max-width: 900px;
+    border: none;
+    border-top: 1px solid #deddeb;
+    margin: 30px auto;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        width: 100%;
+    }
+}
